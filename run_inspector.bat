@@ -1,0 +1,3 @@
+@echo off
+echo Starting MCP Server in SSE mode for MCP Inspector...
+python mcp_server/server.py sse

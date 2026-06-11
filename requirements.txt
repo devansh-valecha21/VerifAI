@@ -1,0 +1,10 @@
+mcp
+langchain
+langchain-community
+langchain-groq
+langchain-huggingface
+faiss-cpu
+pypdf
+tavily-python
+python-dotenv
+sentence-transformers
